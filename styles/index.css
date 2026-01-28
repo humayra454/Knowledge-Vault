@@ -206,8 +206,6 @@
     margin-top: 16px;
 }
 #problems .cards{
-   /* display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); */
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -272,11 +270,6 @@
 #solution .two img{
 width: 500px;
 height: 500px;
-/* background: linear-gradient url(../assets/knowledge.png);
-   object-fit: cover;
-   background-size: contain;
-   background-position: center;
-   background-repeat: no-repeat; */
 }
 #solution .three span{
     color: #30B868;
